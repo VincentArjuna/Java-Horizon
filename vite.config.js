@@ -7,12 +7,11 @@ export default defineConfig({
         laravel({
             input: ['resources/css/site.css', 'resources/js/site.js'],
             refresh: true,
+            // Force HTTPS for asset URLs when using ngrok
+            build: {
+                assetsDir: 'build',
+            },
         }),
         tailwindcss(),
     ],
-    server: {
-        watch: {
-            ignored: ['**/storage/framework/views/**'],
-        },
-    },
 });

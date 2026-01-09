@@ -1,15 +1,31 @@
 <!doctype html>
 <html lang="{{ site:short_locale }}">
-    <head>
-        <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
-        <title>{{ title ?? site:name }}</title>
-        {{ vite src="resources/js/site.js|resources/css/site.css" }}
-    </head>
-    <body class="bg-slate-100 dark:bg-gray-800 font-sans leading-normal text-slate-800 dark:text-gray-400">
-        <div class="mx-auto px-2 lg:min-h-screen flex flex-col items-center justify-center">
-            {{ template_content }}
-        </div>
-    </body>
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>
+        {{ title ?? "Java Horizon - Discover the Beauty of East Java" }}
+    </title>
+
+    <meta
+        name="description"
+        content="{{ description ?? 'Explore breathtaking destinations in East Java including Mount Bromo, Ijen Crater, and more with our expert guided tours' }}"
+    >
+
+    <meta name="generator" content="v0.app">
+
+    <!-- Icons -->
+    <link rel="icon" href="/icon-light-32x32.png" media="(prefers-color-scheme: light)">
+    <link rel="icon" href="/icon-dark-32x32.png" media="(prefers-color-scheme: dark)">
+    <link rel="icon" type="image/svg+xml" href="/icon.svg">
+    <link rel="apple-touch-icon" href="/apple-icon.png">
+
+    {{ vite src="resources/css/site.css|resources/js/site.js" }}
+</head>
+
+<body class="font-sans antialiased">
+    {{ template_content }}
+</body>
 </html>

@@ -1,0 +1,137 @@
+<section class="relative h-screen min-h-[600px] overflow-hidden" data-hero-carousel>
+    <!-- Background Slides -->
+    <div class="absolute inset-0" data-hero-slides>
+        <div class="absolute inset-0 transition-opacity duration-1000 opacity-100" data-slide="0">
+            <img
+                src="/mount-bromo-sunrise-volcanic-landscape-east-java.jpg"
+                alt="Majestic Mount Bromo volcano at sunrise with golden light illuminating the crater and surrounding volcanic landscape in East Java"
+                class="w-full h-full object-cover"
+            >
+            <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-transparent"></div>
+        </div>
+
+        <div class="absolute inset-0 transition-opacity duration-1000 opacity-0" data-slide="1">
+            <img
+                src="/malang-city-colonial-architecture-indonesia.jpg"
+                alt="Traditional Javanese temple complex with intricate stone carvings and ancient architecture surrounded by lush tropical vegetation"
+                class="w-full h-full object-cover"
+            >
+            <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-transparent"></div>
+        </div>
+
+        <div class="absolute inset-0 transition-opacity duration-1000 opacity-0" data-slide="2">
+            <img
+                src="/tumpak-sewu-waterfall-cascading-indonesia.jpg"
+                alt="Vibrant traditional batik artisan workshop with colorful fabric patterns and local craftspeople working on intricate designs"
+                class="w-full h-full object-cover"
+            >
+            <div class="absolute inset-0 bg-gradient-to-r from-black/60 via-black/40 to-transparent"></div>
+        </div>
+    </div>
+
+    <!-- Content -->
+    <div class="relative z-10 h-full flex items-center">
+        <div class="max-w-7xl mx-auto px-4 md:px-6 lg:px-8 w-full">
+            <div class="max-w-2xl">
+                <div class="animate-fade-in">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 leading-tight">
+                        <span data-hero-title>Discover the Real East Java</span>
+                        <span class="block text-accent mt-2" data-hero-subtitle>Through Local Eyes</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-white/90 mb-8 leading-relaxed" data-hero-description>
+                        Experience authentic cultural immersion and breathtaking adventures in Indonesia's most culturally rich province
+                    </p>
+                </div>
+
+                <div class="flex flex-col sm:flex-row gap-4 animate-slide-up">
+                    <a
+                        href="#destinations"
+                        class="inline-flex items-center justify-center rounded-md bg-primary px-6 py-3 text-base font-medium text-primary-foreground hover:bg-primary/90 transition"
+                    >
+                        <!-- MapPin Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="mr-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                        </svg>
+                        Explore Destinations
+                    </a>
+                    <a
+                        href="#packages"
+                        class="inline-flex items-center justify-center rounded-md bg-white/10 px-6 py-3 text-base font-medium text-white border border-white/30 hover:bg-white/20 backdrop-blur-sm transition"
+                    >
+                        <!-- Calendar Icon -->
+                        <svg xmlns="http://www.w3.org/2000/svg" class="mr-2 h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                        </svg>
+                        View Experiences
+                    </a>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="flex items-center gap-6 md:gap-8 mt-12 text-white/80">
+                    <div class="text-center">
+                        <div class="text-2xl md:text-3xl font-bold text-accent">500+</div>
+                        <div class="text-sm">Happy Travelers</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl md:text-3xl font-bold text-accent">50+</div>
+                        <div class="text-sm">Destinations</div>
+                    </div>
+                    <div class="text-center">
+                        <div class="text-2xl md:text-3xl font-bold text-accent">15+</div>
+                        <div class="text-sm">Local Guides</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Controls -->
+    <button
+        class="absolute left-4 md:left-8 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 flex items-center justify-center text-white hover:bg-white/30 transition-all duration-300"
+        aria-label="Previous slide"
+        data-hero-prev
+    >
+        <!-- ChevronLeft Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+        </svg>
+    </button>
+
+    <button
+        class="absolute right-4 md:right-8 top-1/2 -translate-y-1/2 z-20 w-12 h-12 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 flex items-center justify-center text-white hover:bg-white/30 transition-all duration-300"
+        aria-label="Next slide"
+        data-hero-next
+    >
+        <!-- ChevronRight Icon -->
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+        </svg>
+    </button>
+
+    <!-- Slide Indicators -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 z-20 flex gap-2" data-hero-indicators>
+        <button
+            class="w-3 h-3 rounded-full transition-all duration-300 bg-accent"
+            aria-label="Go to slide 1"
+            data-hero-indicator="0"
+        ></button>
+        <button
+            class="w-3 h-3 rounded-full transition-all duration-300 bg-white/40"
+            aria-label="Go to slide 2"
+            data-hero-indicator="1"
+        ></button>
+        <button
+            class="w-3 h-3 rounded-full transition-all duration-300 bg-white/40"
+            aria-label="Go to slide 3"
+            data-hero-indicator="2"
+        ></button>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="absolute bottom-8 right-8 z-20 animate-bounce">
+        <div class="w-6 h-10 border-2 border-white/60 rounded-full flex justify-center">
+            <div class="w-1 h-3 bg-white/60 rounded-full mt-2 animate-pulse"></div>
+        </div>
+    </div>
+</section>
